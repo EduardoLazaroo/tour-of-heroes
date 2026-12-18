@@ -1,6 +1,6 @@
 export const environment = {
   production: false,
-  // baseUrl: '/api',
-  baseUrl: 'https://curso-tour-of-heroes-api.fly.dev/api',
-
+  // Em desenvolvimento as chamadas vão para /api, que o proxy (src/proxy.conf.json)
+  // redireciona para o json-server local (npm run backend).
+  baseUrl: '/api',
 };
