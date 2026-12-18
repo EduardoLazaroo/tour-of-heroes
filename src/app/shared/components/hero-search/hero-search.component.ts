@@ -33,7 +33,7 @@ export class HeroSearchComponent implements OnInit {
   }
 
   onSelected(selectedItem: MatAutocompleteSelectedEvent): void {
-    //se não colocar ele continua procurando...
+    // Limpa o termo para a busca não continuar disparando após a seleção
     this.searchTerm.next('');
 
     const hero: Hero = selectedItem.option.value;

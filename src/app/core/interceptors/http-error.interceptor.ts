@@ -21,7 +21,7 @@ export class HttpErrorInterceptor implements HttpInterceptor {
     return next.handle(request).pipe(
       catchError((err: HttpErrorResponse) => {
         if (!environment.production){
-          console.log(err);
+          console.error(err);
         }
         let errorMsg = '';
 

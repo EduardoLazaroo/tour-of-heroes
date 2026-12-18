@@ -24,13 +24,5 @@ export class AuthService {
     this.loggedIn.next(false)
     this.router.navigate(['/login'])
   }
-
-  // updateLoggedIn(): void {
-  //   const token = localStorage.getItem('token');
-  //   if (token) {
-  //     this.loggedIn.next(true);
-  //   } else {
-  //     this.loggedIn.next(false);
-  //   }
 }
 

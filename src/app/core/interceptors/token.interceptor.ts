@@ -13,12 +13,7 @@ export class TokenInterceptor implements HttpInterceptor {
     request: HttpRequest<unknown>,
     next: HttpHandler
   ): Observable<HttpEvent<unknown>> {
-    let token = localStorage.getItem('token') || '';
-
-    // if (!token) {
-    //   token = this.generateToken();
-    //   localStorage.setItem('token', token);
-    // }
+    const token = localStorage.getItem('token') || '';
 
     request = request.clone({
       setHeaders: {
@@ -28,7 +23,4 @@ export class TokenInterceptor implements HttpInterceptor {
 
     return next.handle(request);
   }
-  // private generateToken(): string {
-  //   return Math.random().toString(36).substring(2, 12);
-  // }
 }
