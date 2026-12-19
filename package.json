@@ -1,6 +1,9 @@
 {
-  "name": "curso-tour",
+  "name": "tour-of-heroes",
   "version": "0.0.0",
+  "description": "Tour of Heroes em Angular 14 com Angular Material e json-server (projeto de estudo)",
+  "author": "Eduardo Lázaro",
+  "license": "MIT",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
